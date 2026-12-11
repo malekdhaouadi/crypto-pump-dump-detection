@@ -1,0 +1,31 @@
+name: pnd
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pyarrow
+  - scipy
+  - statsmodels
+  - networkx
+  - scikit-learn
+  - lightgbm
+  - shap
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - tqdm
+  - requests
+  - jupyterlab
+  - ipykernel
+  - nbstripout
+  - pytest
+  - pytorch
+  - cpuonly
+  - pip
+  - pip:
+      - arch
+      - streamlit
